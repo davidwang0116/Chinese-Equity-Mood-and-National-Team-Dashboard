@@ -1,45 +1,45 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-11-26T08:41:51",
-    "seconds": 31.3,
+    "at": "2026-11-27T08:52:50",
+    "seconds": 30.6,
     "info": {
       "csi300": {
+        "source": "tencent",
+        "rows": 4104,
+        "last": "2026-11-27"
+      },
+      "csi1000": {
+        "source": "tencent",
+        "rows": 2946,
+        "last": "2026-11-27"
+      },
+      "sse": {
         "source": "tencent",
         "rows": 4103,
         "last": "2026-11-26"
       },
-      "csi1000": {
-        "source": "tencent",
-        "rows": 2945,
-        "last": "2026-11-26"
-      },
-      "sse": {
-        "source": "tencent",
-        "rows": 4102,
-        "last": "2026-11-25"
-      },
       "szse": {
         "source": "tencent",
-        "rows": 4102,
-        "last": "2026-11-25"
+        "rows": 4104,
+        "last": "2026-11-27"
       }
     }
   },
   "asset": {
     "ok": true,
-    "at": "2026-11-26T08:41:52",
-    "seconds": 1.6,
+    "at": "2026-11-27T08:52:51",
+    "seconds": 1.4,
     "info": {
       "source": "eastmoney-hfq",
-      "rows": 3524,
-      "last": "2026-11-26"
+      "rows": 3525,
+      "last": "2026-11-27"
     }
   },
   "qvix": {
     "ok": true,
-    "at": "2026-11-26T08:41:56",
-    "seconds": 4.0,
+    "at": "2026-11-27T08:52:54",
+    "seconds": 3.1,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -48,92 +48,93 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-11-26T08:42:11",
-    "seconds": 14.2,
+    "at": "2026-11-27T08:53:15",
+    "seconds": 20.4,
     "info": {
       "source": "eastmoney-all",
-      "rows": 3436,
-      "last": "2026-11-25"
+      "rows": 3437,
+      "last": "2026-11-26"
     }
   },
   "valuation": {
     "ok": true,
-    "at": "2026-11-26T08:42:19",
-    "seconds": 8.8,
+    "at": "2026-11-27T08:53:21",
+    "seconds": 6.7,
     "info": {
       "erp": {
         "source": "legulegu",
-        "rows": 5251,
-        "last": "2026-11-25"
+        "rows": 5252,
+        "last": "2026-11-26"
       },
       "pe": {
         "error": "'date'"
       },
       "congestion": {
         "source": "legulegu",
-        "rows": 3691,
-        "last": "2026-11-26"
+        "rows": 3692,
+        "last": "2026-11-27"
       }
     }
   },
   "high_low": {
     "ok": true,
-    "at": "2026-11-26T08:42:20",
-    "seconds": 1.1,
+    "at": "2026-11-27T08:53:22",
+    "seconds": 0.9,
     "info": {
       "source": "legulegu",
       "rows": 500,
-      "last": "2026-11-26"
+      "last": "2026-11-27"
     }
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-11-26T08:42:20",
+    "at": "2026-11-27T08:53:22",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-11-26T08:44:59",
-    "seconds": 158.3,
+    "at": "2026-11-27T08:53:42",
+    "seconds": 19.8,
     "info": {
       "per_code": {
-        "510300": "sina",
-        "510310": "sina",
-        "510330": "sina",
-        "159919": "sina",
-        "510050": "sina",
-        "510500": "sina",
-        "159922": "sina",
-        "512100": "sina",
-        "159845": "sina",
-        "588000": "sina",
-        "588080": "sina",
-        "159915": "sina"
+        "510300": "eastmoney",
+        "510310": "eastmoney",
+        "510330": "eastmoney",
+        "159919": "eastmoney",
+        "510050": "eastmoney",
+        "510500": "eastmoney",
+        "159922": "eastmoney",
+        "512100": "eastmoney",
+        "159845": "eastmoney",
+        "588000": "eastmoney",
+        "588080": "eastmoney",
+        "159915": "eastmoney"
       },
-      "rows": 36041,
-      "last": "2026-11-25"
+      "rows": 34879,
+      "last": "2026-11-27"
     }
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-11-26T08:45:41",
-    "seconds": 41.9,
+    "at": "2026-11-27T08:54:37",
+    "seconds": 55.2,
     "info": {
-      "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
+      "spot_rows": 4,
+      "spot_label": "2026-11-26",
       "sse_backfilled_days": 1,
       "sse_remaining": 1,
       "sse_errors": [
-        "2026-11-26: \"None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='str')] are in the [columns]\""
+        "2026-11-27: \"None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='str')] are in the [columns]\""
       ],
-      "rows": 7592,
-      "last": "2026-11-25"
+      "rows": 7604,
+      "last": "2026-11-26"
     }
   },
   "breadth": {
     "ok": true,
-    "at": "2026-11-26T09:16:59",
-    "seconds": 1878.9,
+    "at": "2026-11-27T09:25:55",
+    "seconds": 1877.8,
     "info": {
       "source": "csindex",
       "constituents": 300,

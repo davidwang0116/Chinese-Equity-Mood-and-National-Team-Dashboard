@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-26",
-  "composite": 86.45,
+  "date": "2026-11-27",
+  "composite": 79.06,
   "multiplier": 2.0,
-  "fear": 85.15,
-  "value": 87.01,
-  "nt_intensity": 0.0,
+  "fear": 64.61,
+  "value": 85.25,
+  "nt_intensity": 47.3,
   "nt_active_5d": true,
   "raw": {
-    "dd": -22.9089,
+    "dd": -19.697,
     "qvix": null,
     "breadth": null,
-    "rsi": 27.5621,
-    "boll_z": -1.8298,
-    "turnover": 0.6467,
-    "margin": -10.9791,
-    "erp": 6.3767
+    "rsi": 51.6828,
+    "boll_z": 0.8914,
+    "turnover": 0.6023,
+    "margin": -10.6566,
+    "erp": 6.3453
   }
 }
