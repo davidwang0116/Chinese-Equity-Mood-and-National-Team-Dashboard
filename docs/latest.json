@@ -1,10 +1,10 @@
 {
   "date": "2026-11-27",
-  "composite": 79.06,
+  "composite": 76.9,
   "multiplier": 2.0,
-  "fear": 64.61,
-  "value": 85.25,
-  "nt_intensity": 47.3,
+  "fear": 62.64,
+  "value": 83.01,
+  "nt_intensity": 28.3,
   "nt_active_5d": true,
   "raw": {
     "dd": -19.697,
@@ -12,8 +12,8 @@
     "breadth": null,
     "rsi": 51.6828,
     "boll_z": 0.8914,
-    "turnover": 0.6023,
+    "turnover": 0.6814,
     "margin": -10.6566,
-    "erp": 6.3453
+    "erp": 6.1849
   }
 }
