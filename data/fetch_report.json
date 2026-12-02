@@ -1,41 +1,45 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-12-01T16:22:05",
-    "seconds": 32.7,
+    "at": "2026-12-02T21:49:09",
+    "seconds": 34.0,
     "info": {
       "csi300": {
         "source": "tencent",
-        "rows": 4106,
-        "last": "2026-12-01"
+        "rows": 4107,
+        "last": "2026-12-02"
       },
       "csi1000": {
         "source": "tencent",
-        "rows": 2948,
-        "last": "2026-12-01"
+        "rows": 2949,
+        "last": "2026-12-02"
       },
       "sse": {
         "source": "tencent",
-        "rows": 4106,
-        "last": "2026-12-01"
+        "rows": 4107,
+        "last": "2026-12-02"
       },
       "szse": {
         "source": "tencent",
-        "rows": 4106,
-        "last": "2026-12-01"
+        "rows": 4107,
+        "last": "2026-12-02"
       }
     }
   },
   "asset": {
-    "ok": false,
-    "at": "2026-12-01T16:22:17",
-    "error": "RuntimeError: eastmoney-hfq: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。",
-    "last_ok": "2026-11-28T08:13:03"
+    "ok": true,
+    "at": "2026-12-02T21:49:11",
+    "seconds": 1.5,
+    "info": {
+      "source": "eastmoney-hfq",
+      "rows": 3528,
+      "last": "2026-12-02"
+    }
   },
   "qvix": {
     "ok": true,
-    "at": "2026-12-01T16:22:24",
-    "seconds": 7.5,
+    "at": "2026-12-02T21:49:16",
+    "seconds": 5.1,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -44,18 +48,18 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-12-01T16:22:34",
-    "seconds": 9.2,
+    "at": "2026-12-02T21:49:29",
+    "seconds": 13.3,
     "info": {
       "source": "eastmoney-all",
-      "rows": 3439,
-      "last": "2026-11-30"
+      "rows": 3440,
+      "last": "2026-12-01"
     }
   },
   "valuation": {
     "ok": true,
-    "at": "2026-12-01T16:22:53",
-    "seconds": 19.1,
+    "at": "2026-12-02T21:49:49",
+    "seconds": 20.1,
     "info": {
       "erp": {
         "error": "\"['股债利差均线'] not in index\""
@@ -65,31 +69,31 @@
       },
       "congestion": {
         "source": "legulegu",
-        "rows": 3694,
-        "last": "2026-12-01"
+        "rows": 3695,
+        "last": "2026-12-02"
       }
     }
   },
   "high_low": {
     "ok": true,
-    "at": "2026-12-01T16:22:54",
-    "seconds": 0.8,
+    "at": "2026-12-02T21:49:50",
+    "seconds": 1.0,
     "info": {
       "source": "legulegu",
       "rows": 500,
-      "last": "2026-12-01"
+      "last": "2026-12-02"
     }
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-12-01T16:22:54",
+    "at": "2026-12-02T21:49:50",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-12-01T16:25:37",
-    "seconds": 163.1,
+    "at": "2026-12-02T21:52:16",
+    "seconds": 145.8,
     "info": {
       "per_code": {
         "510300": "sina",
@@ -105,26 +109,26 @@
         "588080": "sina",
         "159915": "sina"
       },
-      "rows": 36089,
-      "last": "2026-12-01"
+      "rows": 36101,
+      "last": "2026-12-02"
     }
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-12-01T16:26:15",
-    "seconds": 38.8,
+    "at": "2026-12-02T21:52:50",
+    "seconds": 34.1,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
-      "sse_backfilled_days": 2,
+      "sse_backfilled_days": 1,
       "sse_remaining": 0,
       "sse_errors": [],
-      "rows": 7632,
-      "last": "2026-12-01"
+      "rows": 7640,
+      "last": "2026-12-02"
     }
   },
   "breadth": {
     "ok": true,
-    "at": "2026-12-01T16:57:34",
+    "at": "2026-12-02T22:24:09",
     "seconds": 1878.7,
     "info": {
       "source": "csindex",
