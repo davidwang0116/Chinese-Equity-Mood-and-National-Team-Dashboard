@@ -1,45 +1,45 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-12-04T01:17:49",
-    "seconds": 27.8,
+    "at": "2026-12-05T08:10:10",
+    "seconds": 35.1,
     "info": {
       "csi300": {
         "source": "tencent",
-        "rows": 4108,
-        "last": "2026-12-03"
+        "rows": 4109,
+        "last": "2026-12-04"
       },
       "csi1000": {
         "source": "tencent",
-        "rows": 2950,
-        "last": "2026-12-03"
+        "rows": 2951,
+        "last": "2026-12-04"
       },
       "sse": {
         "source": "tencent",
-        "rows": 4108,
-        "last": "2026-12-03"
+        "rows": 4109,
+        "last": "2026-12-04"
       },
       "szse": {
         "source": "tencent",
-        "rows": 4108,
-        "last": "2026-12-03"
+        "rows": 4109,
+        "last": "2026-12-04"
       }
     }
   },
   "asset": {
     "ok": true,
-    "at": "2026-12-04T01:17:51",
-    "seconds": 1.7,
+    "at": "2026-12-05T08:10:12",
+    "seconds": 1.8,
     "info": {
       "source": "eastmoney-hfq",
-      "rows": 3529,
-      "last": "2026-12-03"
+      "rows": 3530,
+      "last": "2026-12-04"
     }
   },
   "qvix": {
     "ok": true,
-    "at": "2026-12-04T01:17:55",
-    "seconds": 3.9,
+    "at": "2026-12-05T08:10:33",
+    "seconds": 21.8,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -48,8 +48,8 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-12-04T01:18:09",
-    "seconds": 13.8,
+    "at": "2026-12-05T08:10:51",
+    "seconds": 17.4,
     "info": {
       "source": "eastmoney-all",
       "rows": 3442,
@@ -58,8 +58,8 @@
   },
   "valuation": {
     "ok": true,
-    "at": "2026-12-04T01:18:28",
-    "seconds": 19.9,
+    "at": "2026-12-05T08:11:11",
+    "seconds": 19.8,
     "info": {
       "erp": {
         "error": "\"['股债利差均线'] not in index\""
@@ -69,35 +69,35 @@
       },
       "congestion": {
         "source": "legulegu",
-        "rows": 3696,
-        "last": "2026-12-03"
+        "rows": 3697,
+        "last": "2026-12-04"
       }
     }
   },
   "high_low": {
     "ok": true,
-    "at": "2026-12-04T01:18:29",
-    "seconds": 0.9,
+    "at": "2026-12-05T08:11:12",
+    "seconds": 1.0,
     "info": {
       "source": "legulegu",
       "rows": 500,
-      "last": "2026-12-03"
+      "last": "2026-12-04"
     }
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-12-04T01:18:29",
+    "at": "2026-12-05T08:11:12",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-12-04T01:20:46",
-    "seconds": 136.8,
+    "at": "2026-12-05T08:13:51",
+    "seconds": 159.1,
     "info": {
       "per_code": {
         "510300": "sina",
-        "510310": "eastmoney",
+        "510310": "sina",
         "510330": "sina",
         "159919": "sina",
         "510050": "sina",
@@ -109,27 +109,27 @@
         "588080": "sina",
         "159915": "sina"
       },
-      "rows": 36113,
-      "last": "2026-12-03"
+      "rows": 36125,
+      "last": "2026-12-04"
     }
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-12-04T01:21:29",
-    "seconds": 42.8,
+    "at": "2026-12-05T08:14:30",
+    "seconds": 38.8,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
       "sse_backfilled_days": 1,
       "sse_remaining": 0,
       "sse_errors": [],
-      "rows": 7648,
-      "last": "2026-12-03"
+      "rows": 7656,
+      "last": "2026-12-04"
     }
   },
   "breadth": {
     "ok": true,
-    "at": "2026-12-04T01:52:47",
-    "seconds": 1878.2,
+    "at": "2026-12-05T08:45:55",
+    "seconds": 1885.2,
     "info": {
       "source": "csindex",
       "constituents": 300,
