@@ -1,45 +1,45 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-12-05T08:10:10",
-    "seconds": 35.1,
+    "at": "2026-12-08T11:04:53",
+    "seconds": 35.3,
     "info": {
       "csi300": {
         "source": "tencent",
-        "rows": 4109,
-        "last": "2026-12-04"
+        "rows": 4111,
+        "last": "2026-12-08"
       },
       "csi1000": {
         "source": "tencent",
-        "rows": 2951,
-        "last": "2026-12-04"
+        "rows": 2953,
+        "last": "2026-12-08"
       },
       "sse": {
         "source": "tencent",
-        "rows": 4109,
-        "last": "2026-12-04"
+        "rows": 4111,
+        "last": "2026-12-08"
       },
       "szse": {
         "source": "tencent",
-        "rows": 4109,
-        "last": "2026-12-04"
+        "rows": 4111,
+        "last": "2026-12-08"
       }
     }
   },
   "asset": {
     "ok": true,
-    "at": "2026-12-05T08:10:12",
-    "seconds": 1.8,
+    "at": "2026-12-08T11:04:56",
+    "seconds": 2.8,
     "info": {
       "source": "eastmoney-hfq",
-      "rows": 3530,
-      "last": "2026-12-04"
+      "rows": 3532,
+      "last": "2026-12-08"
     }
   },
   "qvix": {
     "ok": true,
-    "at": "2026-12-05T08:10:33",
-    "seconds": 21.8,
+    "at": "2026-12-08T11:05:14",
+    "seconds": 18.0,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -48,18 +48,18 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-12-05T08:10:51",
-    "seconds": 17.4,
+    "at": "2026-12-08T11:06:02",
+    "seconds": 48.3,
     "info": {
       "source": "eastmoney-all",
-      "rows": 3442,
-      "last": "2026-12-03"
+      "rows": 3444,
+      "last": "2026-12-07"
     }
   },
   "valuation": {
     "ok": true,
-    "at": "2026-12-05T08:11:11",
-    "seconds": 19.8,
+    "at": "2026-12-08T11:06:24",
+    "seconds": 22.0,
     "info": {
       "erp": {
         "error": "\"['股债利差均线'] not in index\""
@@ -69,31 +69,31 @@
       },
       "congestion": {
         "source": "legulegu",
-        "rows": 3697,
-        "last": "2026-12-04"
+        "rows": 3699,
+        "last": "2026-12-08"
       }
     }
   },
   "high_low": {
     "ok": true,
-    "at": "2026-12-05T08:11:12",
-    "seconds": 1.0,
+    "at": "2026-12-08T11:06:25",
+    "seconds": 1.3,
     "info": {
       "source": "legulegu",
       "rows": 500,
-      "last": "2026-12-04"
+      "last": "2026-12-08"
     }
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-12-05T08:11:12",
+    "at": "2026-12-08T11:06:25",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-12-05T08:13:51",
-    "seconds": 159.1,
+    "at": "2026-12-08T11:09:15",
+    "seconds": 169.3,
     "info": {
       "per_code": {
         "510300": "sina",
@@ -109,27 +109,29 @@
         "588080": "sina",
         "159915": "sina"
       },
-      "rows": 36125,
-      "last": "2026-12-04"
+      "rows": 36137,
+      "last": "2026-12-07"
     }
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-12-05T08:14:30",
-    "seconds": 38.8,
+    "at": "2026-12-08T11:09:59",
+    "seconds": 44.5,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
       "sse_backfilled_days": 1,
-      "sse_remaining": 0,
-      "sse_errors": [],
-      "rows": 7656,
-      "last": "2026-12-04"
+      "sse_remaining": 1,
+      "sse_errors": [
+        "2026-12-08: \"None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='str')] are in the [columns]\""
+      ],
+      "rows": 7664,
+      "last": "2026-12-07"
     }
   },
   "breadth": {
     "ok": true,
-    "at": "2026-12-05T08:45:55",
-    "seconds": 1885.2,
+    "at": "2026-12-08T11:41:21",
+    "seconds": 1882.3,
     "info": {
       "source": "csindex",
       "constituents": 300,
