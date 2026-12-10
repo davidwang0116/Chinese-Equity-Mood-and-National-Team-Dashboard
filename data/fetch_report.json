@@ -1,41 +1,45 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-12-09T11:47:28",
-    "seconds": 32.2,
+    "at": "2026-12-10T14:41:07",
+    "seconds": 41.6,
     "info": {
       "csi300": {
         "source": "tencent",
-        "rows": 4112,
-        "last": "2026-12-09"
+        "rows": 4113,
+        "last": "2026-12-10"
       },
       "csi1000": {
         "source": "tencent",
-        "rows": 2954,
-        "last": "2026-12-09"
+        "rows": 2955,
+        "last": "2026-12-10"
       },
       "sse": {
         "source": "tencent",
-        "rows": 4112,
-        "last": "2026-12-09"
+        "rows": 4113,
+        "last": "2026-12-10"
       },
       "szse": {
         "source": "tencent",
-        "rows": 4112,
-        "last": "2026-12-09"
+        "rows": 4113,
+        "last": "2026-12-10"
       }
     }
   },
   "asset": {
-    "ok": false,
-    "at": "2026-12-09T11:47:40",
-    "error": "RuntimeError: eastmoney-hfq: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。",
-    "last_ok": "2026-12-08T11:04:56"
+    "ok": true,
+    "at": "2026-12-10T14:41:13",
+    "seconds": 7.0,
+    "info": {
+      "source": "eastmoney-hfq",
+      "rows": 3534,
+      "last": "2026-12-10"
+    }
   },
   "qvix": {
     "ok": true,
-    "at": "2026-12-09T11:47:47",
-    "seconds": 6.7,
+    "at": "2026-12-10T14:41:51",
+    "seconds": 37.5,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -44,18 +48,18 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-12-09T11:48:05",
-    "seconds": 18.6,
+    "at": "2026-12-10T14:42:05",
+    "seconds": 14.4,
     "info": {
       "source": "eastmoney-all",
-      "rows": 3445,
-      "last": "2026-12-08"
+      "rows": 3446,
+      "last": "2026-12-09"
     }
   },
   "valuation": {
     "ok": true,
-    "at": "2026-12-09T11:48:27",
-    "seconds": 21.6,
+    "at": "2026-12-10T14:42:26",
+    "seconds": 21.0,
     "info": {
       "erp": {
         "error": "\"['股债利差均线'] not in index\""
@@ -65,31 +69,31 @@
       },
       "congestion": {
         "source": "legulegu",
-        "rows": 3700,
-        "last": "2026-12-09"
+        "rows": 3701,
+        "last": "2026-12-10"
       }
     }
   },
   "high_low": {
     "ok": true,
-    "at": "2026-12-09T11:48:28",
-    "seconds": 1.1,
+    "at": "2026-12-10T14:42:27",
+    "seconds": 1.0,
     "info": {
       "source": "legulegu",
       "rows": 500,
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     }
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-12-09T11:48:28",
+    "at": "2026-12-10T14:42:27",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-12-09T11:51:12",
-    "seconds": 164.4,
+    "at": "2026-12-10T14:45:20",
+    "seconds": 172.6,
     "info": {
       "per_code": {
         "510300": "sina",
@@ -105,29 +109,27 @@
         "588080": "sina",
         "159915": "sina"
       },
-      "rows": 36149,
-      "last": "2026-12-08"
+      "rows": 36173,
+      "last": "2026-12-10"
     }
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-12-09T11:51:53",
-    "seconds": 41.2,
+    "at": "2026-12-10T14:45:59",
+    "seconds": 39.4,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
-      "sse_backfilled_days": 1,
-      "sse_remaining": 1,
-      "sse_errors": [
-        "2026-12-09: \"None of [Index(['序号', '基金代码', '基金简称', 'ETF类型', '统计日期', '基金份额'], dtype='str')] are in the [columns]\""
-      ],
-      "rows": 7672,
-      "last": "2026-12-08"
+      "sse_backfilled_days": 2,
+      "sse_remaining": 0,
+      "sse_errors": [],
+      "rows": 7688,
+      "last": "2026-12-10"
     }
   },
   "breadth": {
     "ok": true,
-    "at": "2026-12-09T12:23:12",
-    "seconds": 1878.7,
+    "at": "2026-12-10T15:17:18",
+    "seconds": 1878.5,
     "info": {
       "source": "csindex",
       "constituents": 300,
