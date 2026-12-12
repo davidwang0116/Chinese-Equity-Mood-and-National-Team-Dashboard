@@ -1,8 +1,8 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-12-11T15:30:34",
-    "seconds": 39.0,
+    "at": "2026-12-12T14:58:10",
+    "seconds": 26.0,
     "info": {
       "csi300": {
         "source": "tencent",
@@ -28,14 +28,14 @@
   },
   "asset": {
     "ok": false,
-    "at": "2026-12-11T15:30:47",
+    "at": "2026-12-12T14:58:25",
     "error": "RuntimeError: eastmoney-hfq: Push2RateLimitError: 东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。",
     "last_ok": "2026-12-10T14:41:13"
   },
   "qvix": {
     "ok": true,
-    "at": "2026-12-11T15:31:00",
-    "seconds": 13.9,
+    "at": "2026-12-12T14:58:38",
+    "seconds": 12.7,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -44,8 +44,8 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-12-11T15:31:27",
-    "seconds": 26.8,
+    "at": "2026-12-12T14:58:59",
+    "seconds": 21.0,
     "info": {
       "source": "eastmoney-all",
       "rows": 3447,
@@ -54,8 +54,8 @@
   },
   "valuation": {
     "ok": true,
-    "at": "2026-12-11T15:31:33",
-    "seconds": 5.9,
+    "at": "2026-12-12T14:59:05",
+    "seconds": 6.4,
     "info": {
       "erp": {
         "source": "legulegu",
@@ -74,7 +74,7 @@
   },
   "high_low": {
     "ok": true,
-    "at": "2026-12-11T15:31:34",
+    "at": "2026-12-12T14:59:06",
     "seconds": 1.0,
     "info": {
       "source": "legulegu",
@@ -84,14 +84,14 @@
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-12-11T15:31:34",
+    "at": "2026-12-12T14:59:06",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-12-11T15:34:23",
-    "seconds": 168.6,
+    "at": "2026-12-12T15:01:59",
+    "seconds": 172.8,
     "info": {
       "per_code": {
         "510300": "sina",
@@ -113,11 +113,11 @@
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-12-11T15:34:59",
-    "seconds": 36.2,
+    "at": "2026-12-12T15:02:31",
+    "seconds": 31.8,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
-      "sse_backfilled_days": 1,
+      "sse_backfilled_days": 0,
       "sse_remaining": 0,
       "sse_errors": [],
       "rows": 7696,
@@ -126,8 +126,8 @@
   },
   "breadth": {
     "ok": true,
-    "at": "2026-12-11T16:06:20",
-    "seconds": 1881.2,
+    "at": "2026-12-12T15:33:49",
+    "seconds": 1878.5,
     "info": {
       "source": "csindex",
       "constituents": 300,
