@@ -1,6 +1,6 @@
 # 回测报告 · A股情绪定投 + 救市资金
 
-生成时间 2026-12-16T12:25:56｜标的 510300 后复权（含分红）｜样本 2012-05-28 → 2026-12-16（3538 天，样本内/外分界 2019-08-29）
+生成时间 2026-12-17T06:53:32｜标的 510300 后复权（含分红）｜样本 2012-05-28 → 2026-12-16（3538 天，样本内/外分界 2019-08-29）
 
 ## 1. 子指标有效性（分越高=越恐慌；IC>0 表示恐慌时未来收益更高）
 
@@ -16,7 +16,7 @@
 | erp | 2010-01-04 | 0.105 | 0.246 | 0.371 | {1: -0.64, 2: -0.35, 3: 0.59, 4: 1.91, 5: 7.44} |
 | fear_axis | 2010-01-22 | -0.019 | 0.036 | 0.07 | {1: 3.98, 2: 1.0, 3: -0.45, 4: 1.19, 5: 3.23} |
 | composite | 2010-01-04 | 0.053 | 0.17 | 0.272 | {1: 1.42, 2: -0.71, 3: 1.57, 4: 0.43, 5: 6.23} |
-| nt_intensity | 2010-01-04 | -0.102 | -0.079 | -0.027 | {1: 5.37, 2: 2.54, 3: 0.09, 4: 0.01, 5: 0.95} |
+| nt_intensity | 2010-01-04 | -0.102 | -0.079 | -0.027 | {1: 5.37, 2: 2.54, 3: 0.08, 4: 0.05, 5: 0.93} |
 | congestion_raw_inv | 2011-09-05 | 0.044 | 0.122 | 0.192 | {1: -0.24, 2: 2.17, 3: 1.87, 4: 2.54, 5: 2.62} |
 
 
@@ -37,16 +37,16 @@
 
 | profile | value_axis | fear_axis_weight | nt_mode | first_half_excess_irr | second_half_excess_irr | full_excess_irr | full_cost_vs_plain | full_avg_mult |
 |---|---|---|---|---|---|---|---|---|
+| heavy_margin | erp_only | 0.3 | observe | 0.74 | 0.54 | 0.43 | -3.11 | 1.401 |
 | heavy_boll_z | erp_only | 0.3 | observe | 0.76 | 0.54 | 0.45 | -3.37 | 1.414 |
 | heavy_breadth | erp_only | 0.3 | observe | 0.77 | 0.54 | 0.46 | -3.58 | 1.408 |
-| heavy_turnover | erp_only | 0.3 | confirm | 0.76 | 0.54 | 0.45 | -3.43 | 1.417 |
 | heavy_rsi | erp_only | 0.3 | confirm | 0.77 | 0.54 | 0.45 | -3.35 | 1.419 |
 | heavy_rsi | erp_only | 0.3 | observe | 0.78 | 0.54 | 0.45 | -3.4 | 1.415 |
-| heavy_margin | erp_only | 0.3 | confirm | 0.74 | 0.54 | 0.42 | -3.08 | 1.404 |
 | heavy_breadth | erp_only | 0.3 | confirm | 0.77 | 0.54 | 0.45 | -3.52 | 1.413 |
-| heavy_margin | erp_only | 0.3 | observe | 0.74 | 0.54 | 0.43 | -3.11 | 1.401 |
-| heavy_turnover | erp_only | 0.3 | observe | 0.77 | 0.53 | 0.45 | -3.48 | 1.413 |
-| heavy_boll_z | erp_only | 0.3 | confirm | 0.76 | 0.53 | 0.44 | -3.31 | 1.419 |
+| heavy_turnover | erp_only | 0.3 | confirm | 0.76 | 0.54 | 0.45 | -3.43 | 1.417 |
+| heavy_margin | erp_only | 0.3 | confirm | 0.74 | 0.54 | 0.42 | -3.08 | 1.404 |
+| equal | erp_only | 0.3 | confirm | 0.76 | 0.53 | 0.45 | -3.37 | 1.41 |
+| equal | erp_only | 0.3 | observe | 0.77 | 0.53 | 0.45 | -3.42 | 1.406 |
 
 
 ### 估值轴构成对比（各组合中位数）
@@ -66,14 +66,14 @@
 |---|---|---|---|---|---|---|
 | heavy_rsi | erp_only | 0.3 | observe | 0.78 | 0.54 | 0.45 |
 | equal | erp_only | 0.3 | observe | 0.77 | 0.53 | 0.45 |
+| config | erp_only | 0.3 | observe | 0.77 | 0.53 | 0.45 |
 | heavy_rsi | erp_only | 0.3 | confirm | 0.77 | 0.54 | 0.45 |
 | heavy_breadth | erp_only | 0.3 | observe | 0.77 | 0.54 | 0.46 |
 | heavy_qvix | erp_only | 0.3 | observe | 0.77 | 0.51 | 0.45 |
 | heavy_turnover | erp_only | 0.3 | observe | 0.77 | 0.53 | 0.45 |
 | heavy_breadth | erp_only | 0.3 | confirm | 0.77 | 0.54 | 0.45 |
-| config | erp_only | 0.3 | observe | 0.77 | 0.53 | 0.45 |
-| heavy_qvix | erp_only | 0.3 | confirm | 0.76 | 0.51 | 0.45 |
-| config | erp_only | 0.3 | confirm | 0.76 | 0.53 | 0.45 |
+| heavy_boll_z | erp_only | 0.3 | confirm | 0.76 | 0.53 | 0.44 |
+| heavy_turnover | erp_only | 0.3 | confirm | 0.76 | 0.54 | 0.45 |
 
 
 ## 4. 救市资金
