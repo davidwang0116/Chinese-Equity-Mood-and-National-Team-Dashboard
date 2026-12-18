@@ -1,45 +1,45 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2026-12-17T06:17:45",
-    "seconds": 34.3,
+    "at": "2026-12-18T05:42:06",
+    "seconds": 30.6,
     "info": {
       "csi300": {
         "source": "tencent",
-        "rows": 4117,
-        "last": "2026-12-16"
+        "rows": 4118,
+        "last": "2026-12-17"
       },
       "csi1000": {
         "source": "tencent",
-        "rows": 2959,
-        "last": "2026-12-16"
+        "rows": 2960,
+        "last": "2026-12-17"
       },
       "sse": {
         "source": "tencent",
-        "rows": 4117,
-        "last": "2026-12-16"
+        "rows": 4118,
+        "last": "2026-12-17"
       },
       "szse": {
         "source": "tencent",
-        "rows": 4117,
-        "last": "2026-12-16"
+        "rows": 4118,
+        "last": "2026-12-17"
       }
     }
   },
   "asset": {
     "ok": true,
-    "at": "2026-12-17T06:17:49",
-    "seconds": 4.0,
+    "at": "2026-12-18T05:42:07",
+    "seconds": 1.4,
     "info": {
       "source": "eastmoney-hfq",
-      "rows": 3538,
-      "last": "2026-12-16"
+      "rows": 3539,
+      "last": "2026-12-17"
     }
   },
   "qvix": {
     "ok": true,
-    "at": "2026-12-17T06:18:02",
-    "seconds": 13.2,
+    "at": "2026-12-18T05:42:33",
+    "seconds": 25.5,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -48,90 +48,90 @@
   },
   "margin": {
     "ok": true,
-    "at": "2026-12-17T06:18:15",
-    "seconds": 13.4,
+    "at": "2026-12-18T05:42:52",
+    "seconds": 19.2,
     "info": {
       "source": "eastmoney-all",
-      "rows": 3451,
-      "last": "2026-12-16"
+      "rows": 3452,
+      "last": "2026-12-17"
     }
   },
   "valuation": {
     "ok": true,
-    "at": "2026-12-17T06:18:23",
-    "seconds": 8.0,
+    "at": "2026-12-18T05:42:59",
+    "seconds": 7.1,
     "info": {
       "erp": {
         "source": "legulegu",
-        "rows": 5266,
-        "last": "2026-12-16"
+        "rows": 5267,
+        "last": "2026-12-17"
       },
       "pe": {
         "error": "'date'"
       },
       "congestion": {
         "source": "legulegu",
-        "rows": 3705,
-        "last": "2026-12-16"
+        "rows": 3706,
+        "last": "2026-12-17"
       }
     }
   },
   "high_low": {
     "ok": true,
-    "at": "2026-12-17T06:18:24",
-    "seconds": 1.2,
+    "at": "2026-12-18T05:43:00",
+    "seconds": 1.0,
     "info": {
       "source": "legulegu",
       "rows": 500,
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     }
   },
   "market_flow": {
     "ok": false,
-    "at": "2026-12-17T06:18:24",
+    "at": "2026-12-18T05:43:00",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2026-12-17T06:20:22",
-    "seconds": 117.5,
+    "at": "2026-12-18T05:45:07",
+    "seconds": 127.1,
     "info": {
       "per_code": {
         "510300": "sina",
         "510310": "eastmoney",
         "510330": "eastmoney",
-        "159919": "sina",
-        "510050": "sina",
+        "159919": "eastmoney",
+        "510050": "eastmoney",
         "510500": "sina",
-        "159922": "eastmoney",
-        "512100": "eastmoney",
-        "159845": "eastmoney",
+        "159922": "sina",
+        "512100": "sina",
+        "159845": "sina",
         "588000": "sina",
         "588080": "sina",
         "159915": "sina"
       },
-      "rows": 36221,
-      "last": "2026-12-16"
+      "rows": 35047,
+      "last": "2026-12-17"
     }
   },
   "etf_shares": {
     "ok": true,
-    "at": "2026-12-17T06:21:53",
-    "seconds": 91.6,
+    "at": "2026-12-18T05:45:40",
+    "seconds": 32.7,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
       "sse_backfilled_days": 1,
       "sse_remaining": 0,
       "sse_errors": [],
-      "rows": 7720,
-      "last": "2026-12-16"
+      "rows": 7728,
+      "last": "2026-12-17"
     }
   },
   "breadth": {
     "ok": true,
-    "at": "2026-12-17T06:53:12",
-    "seconds": 1878.9,
+    "at": "2026-12-18T06:16:58",
+    "seconds": 1877.7,
     "info": {
       "source": "csindex",
       "constituents": 300,
