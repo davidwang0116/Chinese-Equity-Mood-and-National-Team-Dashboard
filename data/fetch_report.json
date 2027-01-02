@@ -1,8 +1,8 @@
 {
   "indexes": {
     "ok": true,
-    "at": "2027-01-01T07:24:07",
-    "seconds": 28.2,
+    "at": "2027-01-02T06:53:37",
+    "seconds": 24.8,
     "info": {
       "csi300": {
         "source": "tencent",
@@ -28,8 +28,8 @@
   },
   "asset": {
     "ok": true,
-    "at": "2027-01-01T07:24:11",
-    "seconds": 4.1,
+    "at": "2027-01-02T06:53:38",
+    "seconds": 1.2,
     "info": {
       "source": "eastmoney-hfq",
       "rows": 3549,
@@ -38,8 +38,8 @@
   },
   "qvix": {
     "ok": true,
-    "at": "2027-01-01T07:24:20",
-    "seconds": 8.8,
+    "at": "2027-01-02T06:53:42",
+    "seconds": 3.6,
     "info": {
       "source": "optbbs-300etf",
       "rows": 1664,
@@ -48,8 +48,8 @@
   },
   "margin": {
     "ok": true,
-    "at": "2027-01-01T07:25:02",
-    "seconds": 41.9,
+    "at": "2027-01-02T06:54:06",
+    "seconds": 24.5,
     "info": {
       "source": "eastmoney-all",
       "rows": 3461,
@@ -58,8 +58,8 @@
   },
   "valuation": {
     "ok": true,
-    "at": "2027-01-01T07:25:09",
-    "seconds": 6.7,
+    "at": "2027-01-02T06:54:13",
+    "seconds": 6.4,
     "info": {
       "erp": {
         "source": "legulegu",
@@ -78,8 +78,8 @@
   },
   "high_low": {
     "ok": true,
-    "at": "2027-01-01T07:25:10",
-    "seconds": 1.1,
+    "at": "2027-01-02T06:54:14",
+    "seconds": 1.0,
     "info": {
       "source": "legulegu",
       "rows": 500,
@@ -88,14 +88,14 @@
   },
   "market_flow": {
     "ok": false,
-    "at": "2027-01-01T07:25:10",
+    "at": "2027-01-02T06:54:14",
     "error": "AttributeError: stock_market_fund_flow 已在 1.20.45 更名为 stock_fund_flow_market_em，请改用 ak.stock_fund_flow_market_em；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_market_em\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename",
     "last_ok": "2026-11-14T06:50:16"
   },
   "etf_daily": {
     "ok": true,
-    "at": "2027-01-01T07:27:42",
-    "seconds": 152.6,
+    "at": "2027-01-02T06:56:36",
+    "seconds": 142.5,
     "info": {
       "per_code": {
         "510300": "sina",
@@ -117,11 +117,11 @@
   },
   "etf_shares": {
     "ok": true,
-    "at": "2027-01-01T07:28:17",
-    "seconds": 34.7,
+    "at": "2027-01-02T06:57:07",
+    "seconds": 31.4,
     "info": {
       "spot_error": "502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%7Cweb&fid=f12&fs=b%3",
-      "sse_backfilled_days": 1,
+      "sse_backfilled_days": 0,
       "sse_remaining": 0,
       "sse_errors": [],
       "rows": 7808,
@@ -130,8 +130,8 @@
   },
   "breadth": {
     "ok": true,
-    "at": "2027-01-01T07:59:36",
-    "seconds": 1878.8,
+    "at": "2027-01-02T07:28:26",
+    "seconds": 1878.1,
     "info": {
       "source": "csindex",
       "constituents": 300,
